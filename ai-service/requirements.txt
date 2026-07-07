@@ -1,0 +1,9 @@
+fastapi==0.115.14
+uvicorn[standard]==0.29.0
+mediapipe==0.10.21
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+python-multipart==0.0.9
+pymongo==4.6.3
+python-dotenv==1.0.1
+Pillow==10.2.0
